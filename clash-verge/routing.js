@@ -1,4 +1,4 @@
-// Unified routing build: 6c1b53e76d131eee
+// Unified routing build: f52fea7c374b6530
 // Generated file. Edit src/*.yaml and rebuild.
 const ROUTING = {
   "proxy-groups": [
